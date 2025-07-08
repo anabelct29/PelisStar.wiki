@@ -2,7 +2,7 @@
 
 | Identificación | Nombre corto             | Descripción  |  rol | 
 |----------------|--------------------------|--------------------- | --------------------------------------------------------------------------|
-| HU001          | Registrar título         | Como usuario, quiero agregar películas o series con su título, género, estado y favorito, para organizar mi catálogo personal. | @anabel |  
+| [HU001    ]      | Registrar título         | Como usuario, quiero agregar películas o series con su título, género, estado y favorito, para organizar mi catálogo personal. | @anabel |  
 | HU002          | Buscar contenido         | Como usuario, quiero buscar títulos por su nombre, para encontrarlos rápidamente dentro de mi colección. | @anabel | 
 | HU003          | Filtrar catálogo         | Como usuario, quiero filtrar las películas o series por género o estado, para explorar contenido según mis preferencias. |  @anabel |  
 | HU004          | Marcar como favorito     | Como usuario, quiero marcar ciertos títulos como favoritos, para acceder más fácilmente a los que más disfruto. |  @anabel |  
