@@ -1,12 +1,12 @@
 ## Listado de historias de usuario 
 
-| Identificador          | Nombre       | Descripción     | Responsable | 
-|------------------------|--------------|-----------------|-------------|
-| [HU001](HU001) | Crear carrera |Como administrador quiero crear una carrera con un nombre especifico y agregar competidores para poder gestionar apuestas para diferentes carreras |@anabelct29|
-| [HU002](HU002)| Ver apuestas | Como administrador quiero poder ver las apuestas de una carrera para poder gestionarlas  |@anabelct29|
-| [HU003](HU003)| Editar Carreras | Como administrador quiero poder editar las carreras existentes para gestionar el control de las carreras. |  @anabelct29|
-| [HU004](HU004) | Eliminar Carreras | Como administrador quiero poder eliminar las carreras existentes para gestionar el control de las carreras. |  @anabelct29|
-| [HU005](HU005)| Terminar Carrera | Como administrador quiero poder terminar las carreras existentes para gestionar el control de las carreras. |  @anabelct29|
+| Identificación | Nombre corto             | Descripción  |  rol | 
+|----------------|--------------------------|--------------------- | --------------------------------------------------------------------------|
+| HU001          | Registrar título         | Como usuario, quiero agregar películas o series con su título, género, estado y favorito, para organizar mi catálogo personal. | @anabel |  
+| HU002          | Buscar contenido         | Como usuario, quiero buscar títulos por su nombre, para encontrarlos rápidamente dentro de mi colección. | @anabel | 
+| HU003          | Filtrar catálogo         | Como usuario, quiero filtrar las películas o series por género o estado, para explorar contenido según mis preferencias. |  @anabel |  
+| HU004          | Marcar como favorito     | Como usuario, quiero marcar ciertos títulos como favoritos, para acceder más fácilmente a los que más disfruto. |  @anabel |  
+| HU005          | Editar y eliminar título | Como usuario, quiero editar o eliminar películas o series del sistema, para corregir errores o mantener mi lista actualizada. |  @anabel |  
 
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
